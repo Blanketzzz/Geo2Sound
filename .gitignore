@@ -1,6 +1,13 @@
 .venv/
 .venv_clean/
+.env
 outputs/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Large public-model weights (link via scripts/setup_weights.sh, do not commit)
+weights/CLAP
+weights/bigvgan
+weights/dinov3-vitl16-pretrain-sat493m
+weights/maa2.ckpt
